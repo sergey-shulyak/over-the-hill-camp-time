@@ -35,3 +35,7 @@ cd tests && dotnet run -- "$(mktemp -d)"    # run the mod against a simulated ga
 ```
 
 Set `GAME_DIR` if the game is not in the default Steam folder on Linux.
+
+## License
+
+[MIT](LICENSE)
