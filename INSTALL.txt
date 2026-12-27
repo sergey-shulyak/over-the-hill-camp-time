@@ -1,0 +1,21 @@
+CAMP TIME - how to install (BepInEx already installed)
+
+1. Close the game.
+2. In Steam: right-click "over the hill" > Manage > Browse local files.
+3. Move the CampTime folder from this zip (BepInEx/plugins/CampTime)
+   into the game's BepInEx/plugins folder.
+4. Start the game and press F7. The game's own prompts remind you of the
+   key while you camp.
+
+The panel has two choices:
+Camp ends:    as usual / after a timer (real minutes) / when I leave
+Time in camp: stopped, slower, usual or faster (riding is not affected)
+
+F7   open the panel (closes by itself after 5 seconds without use)
+F8   switch when the camp ends, without the panel
+F10  small status line on / off (off at first)
+
+Multiplayer: the host needs the mod. Everyone else who has it (same
+version) sees the same settings and can change them. Players without it
+can still join.
+To remove it, delete BepInEx/plugins/CampTime.
